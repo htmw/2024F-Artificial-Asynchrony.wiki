@@ -94,11 +94,13 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 ***
 
-## User Stories henry-i don't mind keeping this section here but there is no user story deliverable for sprint 0
+## User Stories 
 
 ***
 
-#**Sprint 0**
+henry-i don't mind keeping this section here but there is no user story deliverable for sprint 0
+
+**Sprint 0**
 
 
 #(Link to user stories)
