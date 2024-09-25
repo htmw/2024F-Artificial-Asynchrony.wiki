@@ -84,6 +84,16 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 ***
 
+**Sprint Planning**
+
+- Sprint 1 planning
+
+https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ
+
+
+***
+
+
 ## Retrospectives
 
 ***
