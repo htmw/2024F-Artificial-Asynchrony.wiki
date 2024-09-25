@@ -18,10 +18,30 @@ our application provides an easy way to invest and trade your securities to mini
 
 ## Team Members 
 
-(Pictures of all 5 team members as well as role and email address)
+Kassandra Camarillo
+- Team Leader 
 
+![054](https://github.com/user-attachments/assets/e5bf701f-cab5-453d-aa35-97a70dee6b02)
+
+Henry Kim
+- Scrum Master 
+
+![20220702_163914](https://github.com/user-attachments/assets/1cac7688-06c1-43ec-bf7b-014a6ef2ab15)
+
+Abed Mussawi
+
+- Developer 
+
+https://cdn.discordapp.com/attachments/1287564310658285603/1288269887751327836/20230528_200445.jpg?ex=66f49254&is=66f340d4&hm=f741178c86d2fffbb0b0ead7057654287b80eef0a4fcb58d1d99ad60bcf3587e&
+
+Andrew Rowan
+- Developer 
+
+Aviel Sanchez
+- Developer 
 
 ***
+
 
 ## Languages and Tools
 
