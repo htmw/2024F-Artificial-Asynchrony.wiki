@@ -1,8 +1,8 @@
 
 ***
-### Artificial Asynchronous  Wiki - PACE University Capstone Project
+### Artificial Asynchronous  Wiki : Market Magician- PACE University Capstone Project
 ***
- (Logo)
+ (Market Magician Logo)
 
 ***
 ## Project Description 
@@ -32,13 +32,16 @@ Abed Mussawi
 
 - Developer 
 
-
+![abed photo](https://github.com/user-attachments/assets/535d895e-cc96-40f8-9c5b-f6e54878c6b1)
 
 Andrew Rowan
 - Developer 
 
 Aviel Sanchez
 - Developer 
+
+![aviel photo](https://github.com/user-attachments/assets/69618aae-f952-4169-bc50-0a9a1cd8e2b7)
+
 
 ***
 
@@ -72,9 +75,11 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 **Sprint 0**
 
-1. (Deliverable 0 Presentation Video *link*)
-  1a.(View Deliverable 0 Presentation Slides as PDF *link*)
-  1b.(Download Deliverable 0 Presentation Slides as PDF *link*)
+1. (https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz)
+
+  1a.[CS691 Sprint 0.pptx](https://github.com/user-attachments/files/17124234/CS691.Sprint.0.pptx)
+
+  1b.[CS691 Sprint 0.pdf](https://github.com/user-attachments/files/17124236/CS691.Sprint.0.pdf)
 
 
 ***
