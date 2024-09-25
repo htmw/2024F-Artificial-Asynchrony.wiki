@@ -93,7 +93,7 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 ## Team Working Agreement
 
 ***
-(Team Working Agreement as PDF *link* | (Team Working Agreement as Word Document *link*)
+[CS 691 Team Working Agreement.docx](https://github.com/user-attachments/files/17123525/CS.691.Team.Working.Agreement.docx)
 
 
 ***
