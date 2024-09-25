@@ -32,7 +32,7 @@ Abed Mussawi
 
 - Developer 
 
-https://cdn.discordapp.com/attachments/1287564310658285603/1288269887751327836/20230528_200445.jpg?ex=66f49254&is=66f340d4&hm=f741178c86d2fffbb0b0ead7057654287b80eef0a4fcb58d1d99ad60bcf3587e&
+
 
 Andrew Rowan
 - Developer 
