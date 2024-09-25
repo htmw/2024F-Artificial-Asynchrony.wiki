@@ -85,7 +85,7 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 **Sprint 0**
 
-1. (Watch Sprint 0 Retrospective *link*) | (Click here to download mp4 file *link*)
+1. https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U 
 
 
 ***
@@ -113,18 +113,3 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 
 ***
-
-## User Stories 
-
-***
-
-henry-i don't mind keeping this section here but there is no user story deliverable for sprint 0
-
-**Sprint 0**
-
-
-#(Link to user stories)
-
-
-***
-
