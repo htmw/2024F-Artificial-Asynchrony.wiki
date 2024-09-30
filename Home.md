@@ -37,6 +37,9 @@ Abed Mussawi
 Andrew Rowan
 - Developer 
 
+![AndrewRowanPhoto](https://github.com/user-attachments/assets/918a43bd-c0ab-48b7-8563-093b31a7ae5e)
+
+
 Aviel Sanchez
 - Developer 
 
