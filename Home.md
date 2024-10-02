@@ -1,14 +1,18 @@
-<!-- I suggest we remove all these horizontal lines. The headers themselves seem have built-in breaks -->
-***
-<!-- I changed this line from h3 to h1, I've also changed most h2 headings to h1.  -->
+<!-- 
+  Updated headers and format to match sprint 2 from cs691-Wiki-Templates  
+  https://github.com/htmw/CS691-Wiki-Templates/blob/main/Sprint%202.md?plain=1 
+-->
 # Artificial Asynchronous  Wiki : PACE University Capstone Project
+
 ***
+
 ## Market Magician
+
 (Market Magician Logo)
 
-
 ***
-# Project Description 
+
+## Project Description 
 
 An AI that uses historical data, news flow, and intra-day trading data to determine entry and exit points of a stock/fund/crypto using a trained regression model to maximize profits.
 
@@ -16,10 +20,10 @@ This program is for daily traders and investors who want to improve their predic
 Unlike hedge funds, where you need to pay a lot of money out of pocket to manage your investments or risk trading personal funds with untested strategies,
 our application provides an easy way to invest and trade your securities to minimize risk and maximize profits.
 
-
 ***
+
 <!-- updated team members following wiki feedback -hkim -->
-# Team Members
+## Team Members
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
@@ -60,6 +64,8 @@ our application provides an easy way to invest and trade your securities to mini
   </tr>
 </table>
 
+***
+
 <!-- Commented out, can probably delete after group consensus
 # Team Members 
 
@@ -92,88 +98,149 @@ Aviel Sanchez
 
 -->
 
+## Project Design
+
+An overview of how we are going to implement this project
+
 ***
 
-# Languages and Tools
+## Languages and Tools
 
-## Programming Languages and Frameworks
+### Programming Languages and Frameworks
+
+<img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"
+  title="Python" alt="Python" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+  title="JavaScript" alt="JavaScript" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg"
+  title="Java" alt="Java" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"
+  title="HTML" alt="HTML" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg"
+  title="CSS" alt="CSS" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg"
+  title="React" alt="React" width="100" height="120"
+/>
 
 Python, JavaScript, Java, HTML, CSS, React
 
-## Algorithms
+***
 
-Machine Learning, TensorFlow, PyTorch
+### Algorithms
 
-## Databases
+<img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg"
+  title="TensorFlow" alt="TensorFlow" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg"
+  title="PyTorch" alt="PyTorch" width="100" height="120"
+/>
+          
+TensorFlow, PyTorch
 
+***
+
+### Databases
+
+<img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" 
+  title="MongoDB" alt="MongoDB" width="100" height="120"
+/>
+          
 MongoDB
 
-## Tools
+***
+
+### Tools
+
+<img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" 
+  title="GitHub" alt="GitHub" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" 
+  title="VSCode" alt="VSCode" width="100" height="120"
+/> <img 
+  src="link to logos not found on devicon.dev"
+  title="ClickUp" alt="ClickUp" width="100" height="120"
+/> <img 
+  src="link to logos not found on devicon.dev"
+  title="Y!finance" alt="Y!finance" width="100" height="120"
+/> <img 
+  src="link to logos not found on devicon.dev"
+  title="QuantCoonnect" alt="QQuantConnect" width="100" height="120"
+/>
 
 GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
-
 ***
 
-# CS691 - Fall 2024 Deliverables
+## CS691 - Fall 2024 Deliverables
 
-# Presentations (Sprint Reviews)
+### Presentations (Sprint Reviews)
 
-***
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) 
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17124236/CS691.Sprint.0.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17124234/CS691.Sprint.0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-**Sprint 0**
+2. [Watch Deliverable 1 Presentation Video]() 
+<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]()
 
-1. [Watch Sprint 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz)
+### Sprint Burndown Charts and Completed Tasks
 
-1a. [CS691 Sprint 0.pptx](https://github.com/user-attachments/files/17124234/CS691.Sprint.0.pptx)
+1. [Sprint 0 Completed Tasks]()
+2. [Sprint 1 Burndown Chart and Completed Tasks]()
 
-1b. [CS691 Sprint 0.pdf](https://github.com/user-attachments/files/17124236/CS691.Sprint.0.pdf)
+### Sprint Planning
 
+1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ)
+2. [Watch Sprint 2 Planning]()
+3. [Watch Sprint 3 Planning]()
 
-***
+### Sprint Retrospectives
 
-**Sprint Planning**
+1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U)
+2. [Watch Sprint 1 Retrospective]()
+3. [Watch Sprint 2 Retrospective]()
+4. [Watch Sprint 3 Retrospective]()
 
-[Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ)
+### Team Working Agreement
 
-
-***
-
-
-# Retrospectives
-
-***
-
-**Sprint 0**
-
-[Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U)
-
-
-***
-
-# Team Working Agreement
-
-***
 <!-- need to update link location -->
-[CS 691 Team Working Agreement.docx](https://github.com/user-attachments/files/17123525/CS.691.Team.Working.Agreement.docx)
-
-
-***
-
-# Additional Project Information
+[Team Working Agreement as PDF]() | <a id="raw-url" href="https://github.com/user-attachments/files/17123525/CS.691.Team.Working.Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 
-# Product Personas
+### Additional Project Information
+
+[Conceptual Architecture Diagram]()| [Sequence Diagram]()
 
 ***
 
-[New Investor](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%201.pdf)
-<br/>
-[Financial Advisor](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%202.pdf)
-<br/>
-[Hedge Fund Manager](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%203.pdf)
-<br/>
+## Additional Project Artifacts
+
+### Product Personas
+1. [New Investor](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%201.pdf)
+2. [Financial Advisor](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%202.pdf)
+3. [Hedge Fund Manager](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%203.pdf)
 
 
-***
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Acceptance Criteria
+
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+
