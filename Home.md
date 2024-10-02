@@ -124,10 +124,13 @@ https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ
 ## Product Personas
 
 ***
+[New Investor] (https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%201.pdf)
+<br/>
 
-(Link to persona 1)
-(Link to persona 2)
-(Link to persona 3)
+[Financial Advisor] (https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%202.pdf)
+<br/>
+[Hedge Fund Manager] (https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Personas/persona%203.pdf)
+<br/>
 
 
 ***
