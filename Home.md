@@ -1,6 +1,6 @@
 
 ***
-### Artificial Asynchronous  Wiki : Market Magician- PACE University Capstone Project
+# Artificial Asynchronous  Wiki : Market Magician- PACE University Capstone Project
 ***
  (Market Magician Logo)
 
