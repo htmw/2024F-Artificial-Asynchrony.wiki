@@ -1,9 +1,11 @@
 <!-- I suggest we remove all these horizontal lines. The headers themselves seem have built-in breaks -->
 ***
 <!-- I changed this line from h3 to h1, I've also changed most h2 headings to h1.  -->
-# Artificial Asynchronous  Wiki : Market Magician- PACE University Capstone Project
+# Artificial Asynchronous  Wiki : PACE University Capstone Project
 ***
- (Market Magician Logo)
+##Market Magician
+(Market Magician Logo)
+
 
 ***
 # Project Description 
