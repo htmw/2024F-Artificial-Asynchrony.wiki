@@ -1,5 +1,4 @@
 
-Test Text
 
 ***
 # Artificial Asynchronous  Wiki : Market Magician- PACE University Capstone Project
