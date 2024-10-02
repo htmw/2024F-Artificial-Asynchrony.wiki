@@ -3,7 +3,7 @@
 <!-- I changed this line from h3 to h1, I've also changed most h2 headings to h1.  -->
 # Artificial Asynchronous  Wiki : PACE University Capstone Project
 ***
-##Market Magician
+## Market Magician
 (Market Magician Logo)
 
 
