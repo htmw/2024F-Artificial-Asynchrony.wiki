@@ -184,14 +184,14 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 ### Presentations (Sprint Reviews)
 
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) 
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) | <a id="raw-url" href="">Download video as mp4</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17124236/CS691.Sprint.0.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17124234/CS691.Sprint.0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 1 Presentation Video]() 
+2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download video as mp4</a> 
 <br />2a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]()
+<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download video as mp4</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
@@ -202,14 +202,18 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ)
 2. [Watch Sprint 2 Planning]()
+<!--
 3. [Watch Sprint 3 Planning]()
+-->
 
 ### Sprint Retrospectives
 
 1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U)
 2. [Watch Sprint 1 Retrospective]()
+<!--
 3. [Watch Sprint 2 Retrospective]()
 4. [Watch Sprint 3 Retrospective]()
+-->
 
 ### Team Working Agreement
 
