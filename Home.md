@@ -185,8 +185,8 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 ### Presentations (Sprint Reviews)
 
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) | <a id="raw-url" href="">Download video as mp4</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17124236/CS691.Sprint.0.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17124234/CS691.Sprint.0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/pdfs/CS691_Sprint_0.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/ppts/CS691_Sprint_0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download video as mp4</a> 
 <br />2a. [View Deliverable 1 Presentation Slides as PDF]()
