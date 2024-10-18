@@ -66,38 +66,6 @@ our application provides an easy way to invest and trade your securities to mini
 
 ***
 
-<!-- Commented out, can probably delete after group consensus
-# Team Members 
-
-Kassandra Camarillo
-- Team Leader 
-
-![054](https://github.com/user-attachments/assets/e5bf701f-cab5-453d-aa35-97a70dee6b02)
-
-Henry Kim
-- Scrum Master 
-
-![20220702_163914](https://github.com/user-attachments/assets/1cac7688-06c1-43ec-bf7b-014a6ef2ab15)
-
-Abed Mussawi
-
-- Developer 
-
-![abed photo](https://github.com/user-attachments/assets/535d895e-cc96-40f8-9c5b-f6e54878c6b1)
-
-Andrew Rowan
-- Developer 
-
-![AndrewRowanPhoto](https://github.com/user-attachments/assets/918a43bd-c0ab-48b7-8563-093b31a7ae5e)
-
-
-Aviel Sanchez
-- Developer 
-
-![aviel photo](https://github.com/user-attachments/assets/69618aae-f952-4169-bc50-0a9a1cd8e2b7)
-
--->
-
 ## Project Design
 
 An overview of how we are going to implement this project
@@ -137,23 +105,26 @@ Python, JavaScript, Java, HTML, CSS, React
 <img 
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg"
   title="TensorFlow" alt="TensorFlow" width="100" height="120"
-/> <img 
+/> 
+<!--
+<img 
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg"
   title="PyTorch" alt="PyTorch" width="100" height="120"
 />
+-->
           
-TensorFlow, PyTorch
+TensorFlow
 
 ***
 
 ### Databases
 
 <img 
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" 
-  title="MongoDB" alt="MongoDB" width="100" height="120"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" 
+  title="PostgreSQL" alt="PostgreSQL" width="100" height="120"
 />
           
-MongoDB
+PostgreSQL
 
 ***
 
@@ -166,17 +137,14 @@ MongoDB
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" 
   title="VSCode" alt="VSCode" width="100" height="120"
 /> <img 
-  src="link to logos not found on devicon.dev"
-  title="ClickUp" alt="ClickUp" width="100" height="120"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg"
+  title="Jira" alt="Jira" width="100" height="120"
 /> <img 
   src="link to logos not found on devicon.dev"
   title="Y!finance" alt="Y!finance" width="100" height="120"
-/> <img 
-  src="link to logos not found on devicon.dev"
-  title="QuantCoonnect" alt="QQuantConnect" width="100" height="120"
 />
 
-GitHub, VSCode, ClickUp, Y!finance, QuantConnect
+GitHub, VSCode, Jira
 
 ***
 
@@ -200,19 +168,19 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 ### Sprint Planning
 
-1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ)
-2. [Watch Sprint 2 Planning]()
+1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ) | <a id="raw-url" href="">Download video as mp4</a> 
 <!--
-3. [Watch Sprint 3 Planning]()
+2. [Watch Sprint 2 Planning]() | <a id="raw-url" href="">Download video as mp4</a> 
+3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
 ### Sprint Retrospectives
 
-1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U)
-2. [Watch Sprint 1 Retrospective]()
+1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U) | <a id="raw-url" href="">Download video as mp4</a> 
+2. [Watch Sprint 1 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> 
 <!--
-3. [Watch Sprint 2 Retrospective]()
-4. [Watch Sprint 3 Retrospective]()
+3. [Watch Sprint 2 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> 
+4. [Watch Sprint 3 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
 ### Team Working Agreement
@@ -224,7 +192,7 @@ GitHub, VSCode, ClickUp, Y!finance, QuantConnect
 
 ### Additional Project Information
 
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+[Conceptual Architecture Diagram]() | [Sequence Diagram]()
 
 ***
 
