@@ -186,7 +186,7 @@ GitHub, VSCode, Jira
 ### Team Working Agreement
 
 <!-- need to update link location -->
-[Team Working Agreement as PDF]() | <a id="raw-url" href="https://github.com/user-attachments/files/17123525/CS.691.Team.Working.Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Team%20Working%20Agreement/CS691%20Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Team%20Working%20Agreement/CS691%20Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 
