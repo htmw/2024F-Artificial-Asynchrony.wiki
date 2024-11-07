@@ -166,11 +166,11 @@ GitHub, VSCode, Jira
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%200%20Completed%20Tasks.xlsx)
 2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%20Burndown.png)
 
-### Sprint Planning
+### Sprint Planning (add raw)
 
 1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Planning/Sprint%201%20Planning.mp4">Download video as mp4</a> 
+2. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=n5GSg_g9aDs) | <a id="raw-url" href="">Download video as mp4</a> 
 <!--
-2. [Watch Sprint 2 Planning]() | <a id="raw-url" href="">Download video as mp4</a> 
 3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
