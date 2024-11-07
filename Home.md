@@ -190,7 +190,7 @@ GitHub, VSCode, Jira
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
-<br />3d. [Watch Demo 2]()
+<br />3d. [Watch Demo 2]() | <a id="raw-url" href="">Download video as mp4</a> 
 
 
 ### Sprint Burndown Charts and Completed Tasks (add sprint 1 comp tasks, sprint 2 stuff)
@@ -204,7 +204,7 @@ GitHub, VSCode, Jira
 1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Planning/Sprint%201%20Planning.mp4">Download video as mp4</a> 
 2. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=n5GSg_g9aDs) | <a id="raw-url" href="">Download video as mp4</a> 
 <!--
-3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> 
+3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
 ### Sprint Retrospectives
