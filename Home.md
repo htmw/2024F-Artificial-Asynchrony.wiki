@@ -81,10 +81,12 @@ From the first design iteration, the application was split into 3 main parts:
 The plan was to develop these independently and link them later due to the geographically dispersed nature of the team.
 
 ### Sprint 2 
-(describe design)
+After testing and demoing the different pieces, the team combined all the codebases while adding more features to the application. Additional pages were added to the user interface. The backend added a REST framework to create APIs for the front end to interface with. Finally the AI model code was split into a training function and a prediction function.
+This integration allows the application to perform at the minimally viable level. 
 
 <!--
 ### Sprint 3 
+Final project design will be about last set of features we are able to add the app.
 
 -->
 
