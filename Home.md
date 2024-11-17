@@ -243,12 +243,6 @@ GitHub, VSCode, Jira
 [Sprint 1 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 <br />[Sprint 2 Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria (add AC details for each story)
-
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
-
-<!-- 
 ### Application Test Cases
 
 [View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
--->
