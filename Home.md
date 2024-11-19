@@ -114,9 +114,19 @@ Final project design will be about last set of features we are able to add the a
 /> <img 
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg"
   title="React" alt="React" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg"
+  title="React" alt="React" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg"
+  title="React" alt="React" width="100" height="120"
+/> <img 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
+  title="React" alt="React" width="100" height="120"
 />
 
-Python, JavaScript, Java, HTML, CSS, React
+
+Python, JavaScript, Java, HTML, CSS, React, Django, DjangoREST, NodeJS
 
 ***
 
