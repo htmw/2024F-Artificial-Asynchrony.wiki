@@ -170,14 +170,14 @@ GitHub, VSCode, Jira
 
 ## Magic Magician Final Application Artifacts  <!-- hkim -->
 ### Application Manuals
-#### Magic Magician Technical Paper
+#### Magic Magician Technical Paper (Add tech paper here as well?)
 [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
 
 ***
 
 ## CS691 - Fall 2024 Deliverables
 
-### Presentations (Sprint Reviews)
+### Presentations (Need to add presentation, ppt, pdf, mp4, and youtube; add demo, mp4/youtube; add tech paper)
 
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Presentations/Sprint%200%20Presentation.mp4">Download video as mp4</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/pdfs/CS691_Sprint_0.pdf)
@@ -188,28 +188,28 @@ GitHub, VSCode, Jira
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/ppts/CS691%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=Y2tqbuvF_Bk) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Demo/Sprint%201%20Demo.mp4">Download video as mp4</a>
 
-3. [Watch Deliverable 3 Presentation Video]() 
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
+3. [Watch Deliverable 2 Presentation Video]() 
+<br />3a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
 <br />3d. [Watch Demo 2]() | <a id="raw-url" href="">Download video as mp4</a> 
 
 
-### Sprint Burndown Charts and Completed Tasks (add sprint 1 comp tasks, sprint 2 stuff)
+### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%200%20Completed%20Tasks.xlsx)
-2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%20Burndown.png) | [Sprint 1 Completed Tasks]()
-3. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%20Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%201%20Task%20List.xlsx)
+3. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%202%20Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%202%20Task%20List.xlsx)
 
-### Sprint Planning (add sprint 2 raw vid)
+### Sprint Planning 
 
 1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Planning/Sprint%201%20Planning.mp4">Download video as mp4</a> 
-2. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=n5GSg_g9aDs) | <a id="raw-url" href="">Download video as mp4</a> 
+2. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=n5GSg_g9aDs) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Videos/Planning/Sprint%202%20Planning.mp4">Download video as mp4</a> 
 <!--
 3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
-### Sprint Retrospectives
+### Sprint Retrospectives (Need to add mp4 and link youtube)
 
 1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%200%20Retrospective.mp4">Download video as mp4</a> 
 2. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=LqJD0V09akU) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%201%20Retrospective.mp4">Download video as mp4</a> 
