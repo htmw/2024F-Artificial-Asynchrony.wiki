@@ -198,7 +198,7 @@ GitHub, VSCode, Jira
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/ppts/CS691%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=Y2tqbuvF_Bk) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Demo/Sprint%201%20Demo.mp4">Download video as mp4</a>
 
-3. [Watch Deliverable 2 Presentation Video]() 
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/J4JLgty93iI) | <a id="raw-url" href="">Download video as mp4</a> 
 <br />3a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
