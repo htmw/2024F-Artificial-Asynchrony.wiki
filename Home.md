@@ -255,4 +255,4 @@ GitHub, VSCode, Jira
 
 ### Application Test Cases (Need to Add)
 
-[View Test Cases PDF]() | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Test%20Cases/Sprint%202%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
