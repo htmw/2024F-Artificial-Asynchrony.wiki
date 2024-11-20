@@ -187,10 +187,9 @@ GitHub, VSCode, Jira
 
 ## CS691 - Fall 2024 Deliverables
 
-### Presentations (Need to add presentation, ppt, pdf, mp4, and youtube; add demo, mp4/youtube; add tech paper)
-
+### Presentations 
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Presentations/Sprint%200%20Presentation.mp4">Download video as mp4</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/pdfs/CS691_Sprint_0.pdf)
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Presentations/pdfs/CS691%20Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/ppts/CS691_Sprint_0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=2NKNI1FJQiA) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Presentations/Sprint%201%20Presentation.mp4">Download video as mp4</a> 
@@ -208,7 +207,7 @@ GitHub, VSCode, Jira
 ### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%200%20Completed%20Tasks.xlsx)
-2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%20Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%201%20Task%20List.xlsx)
+2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Sprint%20Metrics/Sprint%201%20Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%201%20Task%20List.xlsx)
 3. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%202%20Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%202%20Task%20List.xlsx)
 
 ### Sprint Planning 
@@ -253,6 +252,6 @@ GitHub, VSCode, Jira
 [Sprint 1 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 <br />[Sprint 2 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
-### Application Test Cases (Need to Add)
+### Application Test Cases 
 
 [View Test Cases PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Test%20Cases/Sprint%202%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
