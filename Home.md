@@ -180,8 +180,8 @@ GitHub, VSCode, Jira
 
 ## Magic Magician Final Application Artifacts  <!-- hkim -->
 ### Application Manuals
-#### Magic Magician Technical Paper (Add tech paper here as well?)
-[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+#### Magic Magician Technical Paper
+[View Technical Paper as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.docx">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -198,11 +198,11 @@ GitHub, VSCode, Jira
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Presentations/ppts/CS691%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=Y2tqbuvF_Bk) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Demo/Sprint%201%20Demo.mp4">Download video as mp4</a>
 
-3. [Watch Deliverable 2 Presentation Video](https://youtu.be/J4JLgty93iI) | <a id="raw-url" href="">Download video as mp4</a> 
-<br />3a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />3b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
-<br />3d. [Watch Demo 2](https://youtu.be/0fEqElGqEws) | <a id="raw-url" href="">Download video as mp4</a> 
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/J4JLgty93iI) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/d548018672da4b43b71c21d96c4f6a691e84c0c3/Videos/Presentations/Sprint%202%20Presentation.mp4">Download video as mp4</a> 
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/d548018672da4b43b71c21d96c4f6a691e84c0c3/Documents/Presentations/pdfs/CS691%20Sprint%202.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/d548018672da4b43b71c21d96c4f6a691e84c0c3/Documents/Presentations/ppts/CS691%20Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [View Technical Paper as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Final%20Artifacts/Technical%20Paper%20draft.docx">Download Technical Paper as Word Document</a>
+<br />3d. [Watch Demo 2](https://youtu.be/0fEqElGqEws) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Videos/Demo/Sprint%202%20Demo.mp4">Download video as mp4</a> 
 
 
 ### Sprint Burndown Charts and Completed Tasks 
@@ -219,11 +219,11 @@ GitHub, VSCode, Jira
 3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> | <a id="raw-url" href="">Download video as mp4</a> 
 -->
 
-### Sprint Retrospectives (Need to add mp4 and link youtube)
+### Sprint Retrospectives
 
 1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%200%20Retrospective.mp4">Download video as mp4</a> 
 2. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=LqJD0V09akU) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%201%20Retrospective.mp4">Download video as mp4</a> 
-3. [Watch Sprint 2 Retrospective](https://youtu.be/9Q0G3Rsudos) | <a id="raw-url" href="">Download video as mp4</a> 
+3. [Watch Sprint 2 Retrospective](https://youtu.be/9Q0G3Rsudos) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Videos/Retrospectives/Sprint%202%20Retrospective.mp4">Download video as mp4</a> 
 <!--
 4. [Watch Sprint 3 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> 
 -->
@@ -234,7 +234,7 @@ GitHub, VSCode, Jira
 
 ***
 
-### Architecture Diagrams (if new or updated diagrams, update links)
+### Architecture Diagrams
 
 [Conceptual Architecture Diagram](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Diagrams/Context%20Diagram.png) | [Sequence Diagram](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Diagrams/Sequence_Diagram.png) | [Architecture Diagram](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Diagrams/Architecture%20Diagram.png) | [ERD Diagram](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Diagrams/ERD.png)
 
@@ -255,4 +255,4 @@ GitHub, VSCode, Jira
 
 ### Application Test Cases (Need to Add)
 
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF]() | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
