@@ -1,7 +1,3 @@
-<!-- hkim
-  Updated headers and format to match sprint 3 from cs691-Wiki-Templates
-  https://github.com/htmw/CS691-Wiki-Templates/blob/main/Sprint%203.md?plain=1
--->
 # Artificial Asynchronous  Wiki : PACE University Capstone Project
 
 ***
@@ -22,8 +18,7 @@ our application provides an easy way to invest and trade your securities to mini
 
 ***
 
-<!-- updated team members following wiki feedback hkim -->
-## Team Members
+## Team Members <!-- hkim -->
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
@@ -67,7 +62,6 @@ our application provides an easy way to invest and trade your securities to mini
 ***
 
 ## Project Design <!-- hkim -->
-<!-- An overview of how we are going to implement this project -->
 
 ### Sprint 0 
 In the initial brainstorming session, the team chose to create an AI stock prediction web application.
@@ -84,11 +78,9 @@ The plan was to develop these independently and link them later due to the geogr
 After testing and demoing the different pieces, the team combined all the codebases while adding more features to the application. Additional pages were added to the user interface. The backend added a REST framework to create APIs for the front end to interface with. Finally the AI model code was split into a training function and a prediction function.
 This integration allows the application to perform at the minimally viable level. 
 
-<!--
-### Sprint 3 
-Final project design will be about last set of features we are able to add the app.
 
--->
+### Sprint 3 
+In the final sprint, the team continued to add features to the application. The main additions were user experience updates, namely user login and registration. On the algorithm side, a Monte Carlo function was created to help evaluate prediction performance. 
 
 ***
 
@@ -179,13 +171,25 @@ GitHub, VSCode, Jira
 ***
 
 ## Magic Magician Final Application Artifacts  <!-- hkim -->
+### Final MVP Demo 
+[Watch MVP Demo Video]() | <a id="raw-url" href="">Download MVP Demo Video</a> ADD LINK
+
 ### Application Manuals
+#### User Manual 
+[View User Manual as PDF]() | <a id="raw-url" href="">Download User Manual as Word Doc</a> ADD LINK
+
+#### Deployment Manual 
+[View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Doc</a> ADD LINK
+
+#### API Documentation 
+[View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Doc</a> ADD LINK
+
 #### Magic Magician Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.docx">Download Technical Paper as Word Document</a>
 
 ***
 
-## CS691 - Fall 2024 Deliverables
+## CS691 - Fall 2024 Deliverables <!-- hkim -->
 
 ### Presentations 
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/zeklDwWDuNw?si=QDC3MyVAeHoU_kUz) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Presentations/Sprint%200%20Presentation.mp4">Download video as mp4</a>
@@ -203,29 +207,34 @@ GitHub, VSCode, Jira
 <br />3c. [View Technical Paper as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Final%20Artifacts/Technical%20Paper%20draft.docx">Download Technical Paper as Word Document</a>
 <br />3d. [Watch Demo 2](https://youtu.be/0fEqElGqEws) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Videos/Demo/Sprint%202%20Demo.mp4">Download video as mp4</a> 
 
+4. [Watch Deliverable 3 Presentation Video]() | <a id="raw-url" href="">Download video as mp4</a> (ADD LINK)
+<br />4a. [View Deliverable 3 Presentation Slides as PDF]() (ADD LINK)
+<br />4b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a> (ADD LINK)
+<br />4c. [Watch Demo 3]() | <a id="raw-url" href="">Download video as mp4</a> (ADD LINK)
+<br />4d. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a> (ADD LINK)
 
-### Sprint Burndown Charts and Completed Tasks 
+
+
+### Sprint Burndown Charts and Completed Tasks <!-- hkim --> 
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%200%20Completed%20Tasks.xlsx)
 2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Sprint%20Metrics/Sprint%201%20Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%201%20Task%20List.xlsx)
 3. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%202%20Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%202%20Task%20List.xlsx)
+4. [Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]() ADD LINK
 
-### Sprint Planning 
+### Sprint Planning <!-- hkim -->
 
 1. [Watch Sprint 1 Planning](https://youtu.be/Ha70qUmELgI?si=o7n5BhWNIaC4wgBZ) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Planning/Sprint%201%20Planning.mp4">Download video as mp4</a> 
 2. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=n5GSg_g9aDs) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Videos/Planning/Sprint%202%20Planning.mp4">Download video as mp4</a> 
-<!--
-3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> | <a id="raw-url" href="">Download video as mp4</a> 
--->
+3. [Watch Sprint 3 Planning]() | <a id="raw-url" href="">Download video as mp4</a> ADD LINK
 
-### Sprint Retrospectives
+
+### Sprint Retrospectives <!-- hkim -->
 
 1. [Watch Sprint 0 Retrospective](https://youtu.be/PB50RkweCrU?si=g0qHWCJ67JLEVm4U) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%200%20Retrospective.mp4">Download video as mp4</a> 
 2. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=LqJD0V09akU) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Videos/Retrospectives/Sprint%201%20Retrospective.mp4">Download video as mp4</a> 
 3. [Watch Sprint 2 Retrospective](https://youtu.be/9Q0G3Rsudos) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Videos/Retrospectives/Sprint%202%20Retrospective.mp4">Download video as mp4</a> 
-<!--
-4. [Watch Sprint 3 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> 
--->
+4. [Watch Sprint 3 Retrospective]() | <a id="raw-url" href="">Download video as mp4</a> ADD LINK
 
 ### Team Working Agreement <!-- hkim -->
 
@@ -250,8 +259,13 @@ GitHub, VSCode, Jira
 ### User Stories
 
 [Sprint 1 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/User%20Stories/Sprint%201%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+
 <br />[Sprint 2 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+
+<br />[Sprint 3 Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a> ADD LINK
 
 ### Application Test Cases 
 
-[View Test Cases PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Test%20Cases/Sprint%202%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
+[View Sprint 2 Test Cases PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Test%20Cases/Sprint%202%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/fced864c040556e4c1571b065e64181d5e2a8016/Documents/Test%20Cases/Sprint%202%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
+
+<br />[View Sprint 3 Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a> ADD LINK
