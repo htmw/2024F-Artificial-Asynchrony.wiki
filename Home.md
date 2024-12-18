@@ -172,7 +172,7 @@ GitHub, VSCode, Jira
 
 ## Magic Magician Final Application Artifacts  <!-- hkim -->
 ### Final MVP Demo 
-[Watch MVP Demo Video](https://youtu.be/Cy-9qL-gc2c) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Videos/Demo/Sprint%203%20Demo.mp4">Download MVP Demo Video</a> ADD LINK
+[Watch MVP Demo Video](https://youtu.be/Cy-9qL-gc2c) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Videos/Demo/Sprint%203%20Demo.mp4">Download MVP Demo Video</a>
 
 ### Application Manuals
 #### User Manual 
