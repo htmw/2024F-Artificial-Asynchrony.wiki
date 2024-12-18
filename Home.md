@@ -184,7 +184,7 @@ GitHub, VSCode, Jira
 #### API Documentation 
 [View API Documentation as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/86cb460cee0473d1f92bc75501793c3b0f498e68/Documents/Final%20Artifacts/API%20Document.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/86cb460cee0473d1f92bc75501793c3b0f498e68/Documents/Final%20Artifacts/API%20Document.docx">Download API Documentation as Word Doc</a> 
 
-#### Magic Magician Technical Paper
+#### Market Magician Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Final%20Artifacts/Technical%20Paper%20draft.docx">Download Technical Paper as Word Document</a>
 
 ***
