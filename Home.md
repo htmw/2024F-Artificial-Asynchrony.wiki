@@ -172,7 +172,7 @@ GitHub, VSCode, Jira
 
 ## Magic Magician Final Application Artifacts  <!-- hkim -->
 ### Final MVP Demo 
-[Watch MVP Demo Video]() | <a id="raw-url" href="">Download MVP Demo Video</a> ADD LINK
+[Watch MVP Demo Video](https://youtu.be/Cy-9qL-gc2c) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Videos/Demo/Sprint%203%20Demo.mp4">Download MVP Demo Video</a> ADD LINK
 
 ### Application Manuals
 #### User Manual 
@@ -219,7 +219,7 @@ GitHub, VSCode, Jira
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%200%20Completed%20Tasks.xlsx)
 2. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/2e2d63d0fcc487792757309a6a4902e29c4e5375/Documents/Sprint%20Metrics/Sprint%201%20Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%201%20Task%20List.xlsx)
 3. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/main/Documents/Sprint%20Metrics/Sprint%202%20Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/Sprint%20Metrics/Sprint%202%20Task%20List.xlsx)
-4. [Sprint 3 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/Sprint%20Metrics/Sprint%203%20Burndown.PNG) | [Sprint 3 Completed Tasks as html](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/Sprint%20Metrics/Sprint%203%20Task%20List.html)
+4. [Sprint 3 Burndown Chart](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/Sprint%20Metrics/Sprint%203%20Burndown.PNG) | [Sprint 3 Completed Tasks as html](https://htmlpreview.github.io/?https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/Sprint%20Metrics/Sprint%203%20Task%20List.html)
 
 ### Sprint Planning <!-- hkim -->
 
@@ -261,7 +261,7 @@ GitHub, VSCode, Jira
 
 <br />[Sprint 2 Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Artificial-Asynchrony/blob/461e612fc134c4dadca8af64dbec2cdf651fda08/Documents/User%20Stories/Sprint%202%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
-<br />[Sprint 3 Stories Spreadsheet as HTML](https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/User%20Stories/Sprint%203%20User%20Stories.html)
+<br />[Sprint 3 Stories Spreadsheet as HTML](https://htmlpreview.github.io/?https://github.com/htmw/2024F-Artificial-Asynchrony/blob/755cc78e06899b417028c0b1193e05ad61619650/Documents/User%20Stories/Sprint%203%20User%20Stories.html)
 
 ### Application Test Cases 
 
